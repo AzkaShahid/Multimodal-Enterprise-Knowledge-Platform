@@ -1,0 +1,312 @@
+{
+  "summary": {
+    "total_examples": 18,
+    "accuracy": 0.8333333333333334,
+    "macro_f1": 0.8833333333333333,
+    "review_count": 3,
+    "high_confidence_errors": 0,
+    "classification_report": {
+      "HR": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "Finance": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 3.0
+      },
+      "IT": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "Legal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "Operations": {
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.5,
+        "support": 3.0
+      },
+      "Sales": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "Unknown": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "accuracy": 0.8333333333333334,
+      "macro avg": {
+        "precision": 0.8571428571428571,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.7571428571428571,
+        "support": 18.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.8833333333333333,
+        "support": 18.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "labels": [
+      "HR",
+      "Finance",
+      "IT",
+      "Legal",
+      "Operations",
+      "Sales",
+      "Unknown"
+    ]
+  },
+  "errors": [
+    {
+      "text": "Domestic business travel expenses are reimbursed up to $250 per day.",
+      "actual": "Finance",
+      "predicted": "Unknown",
+      "confidence": 0.4202,
+      "requires_review": true,
+      "correct": false
+    },
+    {
+      "text": "Visitors must register at reception before entering restricted facilities.",
+      "actual": "Operations",
+      "predicted": "Unknown",
+      "confidence": 0.4202,
+      "requires_review": true,
+      "correct": false
+    },
+    {
+      "text": "Equipment maintenance inspections must be scheduled monthly.",
+      "actual": "Operations",
+      "predicted": "Unknown",
+      "confidence": 0.4061,
+      "requires_review": true,
+      "correct": false
+    }
+  ],
+  "results": [
+    {
+      "text": "New employees must complete onboarding and probation reviews.",
+      "actual": "HR",
+      "predicted": "HR",
+      "confidence": 0.6021,
+      "requires_review": false,
+      "correct": true
+    },
+    {
+      "text": "Staff annual leave requests require supervisor approval.",
+      "actual": "HR",
+      "predicted": "HR",
+      "confidence": 0.5774,
+      "requires_review": false,
+      "correct": true
+    },
+    {
+      "text": "Employee performance appraisals are conducted twice yearly.",
+      "actual": "HR",
+      "predicted": "HR",
+      "confidence": 0.8169,
+      "requires_review": false,
+      "correct": true
+    },
+    {
+      "text": "Domestic business travel expenses are reimbursed up to $250 per day.",
+      "actual": "Finance",
+      "predicted": "Unknown",
+      "confidence": 0.4202,
+      "requires_review": true,
+      "correct": false
+    },
+    {
+      "text": "Accounts payable must reconcile supplier invoices against purchase orders.",
+      "actual": "Finance",
+      "predicted": "Finance",
+      "confidence": 0.5604,
+      "requires_review": false,
+      "correct": true
+    },
+    {
+      "text": "Quarterly expenditure forecasts require budget controller approval.",
+      "actual": "Finance",
+      "predicted": "Finance",
+      "confidence": 0.9079,
+      "requires_review": false,
+      "correct": true
+    },
+    {
+      "text": "Database replication failures must trigger infrastructure alerts.",
+      "actual": "IT",
+      "predicted": "IT",
+      "confidence": 0.7475,
+      "requires_review": false,
+      "correct": true
+    },
+    {
+      "text": "Production API credentials must be rotated every ninety days.",
+      "actual": "IT",
+      "predicted": "IT",
+      "confidence": 0.602,
+      "requires_review": false,
+      "correct": true
+    },
+    {
+      "text": "Endpoint devices require security patches and malware protection.",
+      "actual": "IT",
+      "predicted": "IT",
+      "confidence": 0.8512,
+      "requires_review": false,
+      "correct": true
+    },
+    {
+      "text": "Third-party agreements must comply with contractual obligations.",
+      "actual": "Legal",
+      "predicted": "Legal",
+      "confidence": 0.869,
+      "requires_review": false,
+      "correct": true
+    },
+    {
+      "text": "Personal data processing requires appropriate legal authorization.",
+      "actual": "Legal",
+      "predicted": "Legal",
+      "confidence": 0.7307,
+      "requires_review": false,
+      "correct": true
+    },
+    {
+      "text": "Supplier confidentiality agreements require legal counsel review.",
+      "actual": "Legal",
+      "predicted": "Legal",
+      "confidence": 0.6478,
+      "requires_review": false,
+      "correct": true
+    },
+    {
+      "text": "Visitors must register at reception before entering restricted facilities.",
+      "actual": "Operations",
+      "predicted": "Unknown",
+      "confidence": 0.4202,
+      "requires_review": true,
+      "correct": false
+    },
+    {
+      "text": "Warehouse stock shortages require replenishment orders.",
+      "actual": "Operations",
+      "predicted": "Operations",
+      "confidence": 0.7664,
+      "requires_review": false,
+      "correct": true
+    },
+    {
+      "text": "Equipment maintenance inspections must be scheduled monthly.",
+      "actual": "Operations",
+      "predicted": "Unknown",
+      "confidence": 0.4061,
+      "requires_review": true,
+      "correct": false
+    },
+    {
+      "text": "Prospective customers must receive product quotations within one business day.",
+      "actual": "Sales",
+      "predicted": "Sales",
+      "confidence": 0.656,
+      "requires_review": false,
+      "correct": true
+    },
+    {
+      "text": "Account executives monitor conversion rates and sales pipeline targets.",
+      "actual": "Sales",
+      "predicted": "Sales",
+      "confidence": 0.8921,
+      "requires_review": false,
+      "correct": true
+    },
+    {
+      "text": "Customer acquisition campaigns must track qualified leads.",
+      "actual": "Sales",
+      "predicted": "Sales",
+      "confidence": 0.8917,
+      "requires_review": false,
+      "correct": true
+    }
+  ]
+}

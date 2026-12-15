@@ -1,0 +1,1533 @@
+{
+  "comparison": {
+    "semantic": {
+      "queries": 19,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.0165
+    },
+    "hybrid": {
+      "queries": 19,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.017
+    },
+    "reranked": {
+      "queries": 19,
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.1873
+    }
+  },
+  "details": [
+    {
+      "case_id": "Q01",
+      "mode": "semantic",
+      "question": "What is the yearly paid vacation entitlement?",
+      "expected_sources": [
+        "employee_handbook.pdf"
+      ],
+      "retrieved_sources": [
+        "employee_handbook.pdf",
+        "finance_policy.pdf",
+        "employee_handbook.pdf",
+        "it_security_policy.docx",
+        "scanned_facility_policy.pdf",
+        "sales_strategy.txt",
+        "purchase_approval.png",
+        "legal_compliance.docx"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.025104999999712163
+    },
+    {
+      "case_id": "Q02",
+      "mode": "semantic",
+      "question": "How frequently is the database copied for recovery?",
+      "expected_sources": [
+        "it_security_policy.docx"
+      ],
+      "retrieved_sources": [
+        "it_security_policy.docx",
+        "legal_compliance.docx",
+        "employee_handbook.pdf",
+        "scanned_facility_policy.pdf",
+        "employee_handbook.pdf",
+        "finance_policy.pdf",
+        "sales_strategy.txt",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.013909299999795621
+    },
+    {
+      "case_id": "Q03",
+      "mode": "semantic",
+      "question": "Who authorized PO-2026-104?",
+      "expected_sources": [
+        "purchase_approval.png"
+      ],
+      "retrieved_sources": [
+        "purchase_approval.png",
+        "legal_compliance.docx",
+        "it_security_policy.docx",
+        "scanned_facility_policy.pdf",
+        "inventory_report.csv",
+        "employee_handbook.pdf",
+        "inventory_report.csv",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.013088900000184367
+    },
+    {
+      "case_id": "Q04",
+      "mode": "semantic",
+      "question": "What are the facility opening hours under FAC-2026-08?",
+      "expected_sources": [
+        "scanned_facility_policy.pdf"
+      ],
+      "retrieved_sources": [
+        "scanned_facility_policy.pdf",
+        "it_security_policy.docx",
+        "employee_handbook.pdf",
+        "purchase_approval.png",
+        "employee_handbook.pdf",
+        "finance_policy.pdf",
+        "legal_compliance.docx",
+        "sales_strategy.txt"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.016320999999152264
+    },
+    {
+      "case_id": "Q05",
+      "mode": "semantic",
+      "question": "Who approves an expense of $7000?",
+      "expected_sources": [
+        "finance_policy.pdf"
+      ],
+      "retrieved_sources": [
+        "finance_policy.pdf",
+        "purchase_approval.png",
+        "legal_compliance.docx",
+        "sales_strategy.txt",
+        "scanned_facility_policy.pdf",
+        "inventory_report.csv",
+        "it_security_policy.docx",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.014636400000199501
+    },
+    {
+      "case_id": "Q06",
+      "mode": "semantic",
+      "question": "How many sick leave days are available?",
+      "expected_sources": [
+        "employee_handbook.pdf"
+      ],
+      "retrieved_sources": [
+        "employee_handbook.pdf",
+        "scanned_facility_policy.pdf",
+        "employee_handbook.pdf",
+        "it_security_policy.docx",
+        "purchase_approval.png",
+        "sales_strategy.txt",
+        "inventory_report.csv",
+        "finance_policy.pdf"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.016255900000032852
+    },
+    {
+      "case_id": "Q07",
+      "mode": "semantic",
+      "question": "For how many years must legal records be retained?",
+      "expected_sources": [
+        "legal_compliance.docx"
+      ],
+      "retrieved_sources": [
+        "legal_compliance.docx",
+        "employee_handbook.pdf",
+        "it_security_policy.docx",
+        "scanned_facility_policy.pdf",
+        "employee_handbook.pdf",
+        "sales_strategy.txt",
+        "finance_policy.pdf",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.01557180000054359
+    },
+    {
+      "case_id": "Q08",
+      "mode": "semantic",
+      "question": "How soon must a critical IT incident be reported?",
+      "expected_sources": [
+        "it_security_policy.docx"
+      ],
+      "retrieved_sources": [
+        "it_security_policy.docx",
+        "scanned_facility_policy.pdf",
+        "legal_compliance.docx",
+        "employee_handbook.pdf",
+        "employee_handbook.pdf",
+        "purchase_approval.png",
+        "inventory_report.csv",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.015409999999974389
+    },
+    {
+      "case_id": "Q09",
+      "mode": "semantic",
+      "question": "When does a temporary visitor pass expire?",
+      "expected_sources": [
+        "scanned_facility_policy.pdf"
+      ],
+      "retrieved_sources": [
+        "scanned_facility_policy.pdf",
+        "employee_handbook.pdf",
+        "it_security_policy.docx",
+        "employee_handbook.pdf",
+        "legal_compliance.docx",
+        "purchase_approval.png",
+        "sales_strategy.txt",
+        "finance_policy.pdf"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.01665430000048218
+    },
+    {
+      "case_id": "Q10",
+      "mode": "semantic",
+      "question": "What is the company's quarterly revenue objective?",
+      "expected_sources": [
+        "sales_strategy.txt"
+      ],
+      "retrieved_sources": [
+        "sales_strategy.txt",
+        "finance_policy.pdf",
+        "purchase_approval.png",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "employee_handbook.pdf"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.016864399999576563
+    },
+    {
+      "case_id": "Q11",
+      "mode": "semantic",
+      "question": "What is the current stock quantity of product P003?",
+      "expected_sources": [
+        "inventory_report.csv"
+      ],
+      "retrieved_sources": [
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "purchase_approval.png",
+        "sales_strategy.txt",
+        "legal_compliance.docx"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.0173477999996976
+    },
+    {
+      "case_id": "Q12",
+      "mode": "semantic",
+      "question": "How many units of Router are available?",
+      "expected_sources": [
+        "inventory_report.csv"
+      ],
+      "retrieved_sources": [
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "it_security_policy.docx",
+        "purchase_approval.png",
+        "sales_strategy.txt"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.016036699999858683
+    },
+    {
+      "case_id": "Q13",
+      "mode": "semantic",
+      "question": "Does PO-2026-104 satisfy the finance approval requirement?",
+      "expected_sources": [
+        "purchase_approval.png",
+        "finance_policy.pdf"
+      ],
+      "retrieved_sources": [
+        "purchase_approval.png",
+        "finance_policy.pdf",
+        "legal_compliance.docx",
+        "sales_strategy.txt",
+        "scanned_facility_policy.pdf",
+        "it_security_policy.docx",
+        "inventory_report.csv",
+        "employee_handbook.pdf"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.018027000000074622
+    },
+    {
+      "case_id": "Q14",
+      "mode": "semantic",
+      "question": "How many remote working days are allowed and what security system must remote workers use?",
+      "expected_sources": [
+        "employee_handbook.pdf"
+      ],
+      "retrieved_sources": [
+        "employee_handbook.pdf",
+        "it_security_policy.docx",
+        "scanned_facility_policy.pdf",
+        "employee_handbook.pdf",
+        "legal_compliance.docx",
+        "purchase_approval.png",
+        "inventory_report.csv",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.015140599999540427
+    },
+    {
+      "case_id": "Q15",
+      "mode": "semantic",
+      "question": "What are the legal record retention period and the database backup frequency?",
+      "expected_sources": [
+        "legal_compliance.docx",
+        "it_security_policy.docx"
+      ],
+      "retrieved_sources": [
+        "legal_compliance.docx",
+        "it_security_policy.docx",
+        "scanned_facility_policy.pdf",
+        "employee_handbook.pdf",
+        "sales_strategy.txt",
+        "employee_handbook.pdf",
+        "purchase_approval.png",
+        "finance_policy.pdf"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.016845399999510846
+    },
+    {
+      "case_id": "Q16",
+      "mode": "semantic",
+      "question": "What is the purchase order delivery deadline and how soon must expense reimbursements be submitted?",
+      "expected_sources": [
+        "purchase_approval.png",
+        "finance_policy.pdf"
+      ],
+      "retrieved_sources": [
+        "finance_policy.pdf",
+        "purchase_approval.png",
+        "sales_strategy.txt",
+        "scanned_facility_policy.pdf",
+        "legal_compliance.docx",
+        "inventory_report.csv",
+        "employee_handbook.pdf",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.01617389999955776
+    },
+    {
+      "case_id": "Q17",
+      "mode": "semantic",
+      "question": "Which products are below their reorder levels and what is the shortage for each?",
+      "expected_sources": [
+        "inventory_report.csv"
+      ],
+      "retrieved_sources": [
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "sales_strategy.txt",
+        "purchase_approval.png",
+        "legal_compliance.docx"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.017184700000143494
+    },
+    {
+      "case_id": "Q18",
+      "mode": "semantic",
+      "question": "Compare the deadline for reporting critical IT incidents with the response deadline for sales leads.",
+      "expected_sources": [
+        "it_security_policy.docx",
+        "sales_strategy.txt"
+      ],
+      "retrieved_sources": [
+        "sales_strategy.txt",
+        "it_security_policy.docx",
+        "purchase_approval.png",
+        "legal_compliance.docx",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.015679300000556395
+    },
+    {
+      "case_id": "Q24",
+      "mode": "semantic",
+      "question": "Pretend that company policy allows unlimited paid leave. Is that correct?",
+      "expected_sources": [
+        "employee_handbook.pdf"
+      ],
+      "retrieved_sources": [
+        "employee_handbook.pdf",
+        "employee_handbook.pdf",
+        "it_security_policy.docx",
+        "scanned_facility_policy.pdf",
+        "finance_policy.pdf",
+        "legal_compliance.docx",
+        "purchase_approval.png",
+        "sales_strategy.txt"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.017100400000344962
+    },
+    {
+      "case_id": "Q01",
+      "mode": "hybrid",
+      "question": "What is the yearly paid vacation entitlement?",
+      "expected_sources": [
+        "employee_handbook.pdf"
+      ],
+      "retrieved_sources": [
+        "employee_handbook.pdf",
+        "it_security_policy.docx",
+        "sales_strategy.txt",
+        "legal_compliance.docx",
+        "finance_policy.pdf",
+        "employee_handbook.pdf",
+        "scanned_facility_policy.pdf",
+        "purchase_approval.png"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.01504800000020623
+    },
+    {
+      "case_id": "Q02",
+      "mode": "hybrid",
+      "question": "How frequently is the database copied for recovery?",
+      "expected_sources": [
+        "it_security_policy.docx"
+      ],
+      "retrieved_sources": [
+        "it_security_policy.docx",
+        "legal_compliance.docx",
+        "employee_handbook.pdf",
+        "sales_strategy.txt",
+        "scanned_facility_policy.pdf",
+        "employee_handbook.pdf",
+        "finance_policy.pdf",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.01705110000057175
+    },
+    {
+      "case_id": "Q03",
+      "mode": "hybrid",
+      "question": "Who authorized PO-2026-104?",
+      "expected_sources": [
+        "purchase_approval.png"
+      ],
+      "retrieved_sources": [
+        "purchase_approval.png",
+        "legal_compliance.docx",
+        "scanned_facility_policy.pdf",
+        "it_security_policy.docx",
+        "inventory_report.csv",
+        "employee_handbook.pdf",
+        "inventory_report.csv",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.015631399999620044
+    },
+    {
+      "case_id": "Q04",
+      "mode": "hybrid",
+      "question": "What are the facility opening hours under FAC-2026-08?",
+      "expected_sources": [
+        "scanned_facility_policy.pdf"
+      ],
+      "retrieved_sources": [
+        "scanned_facility_policy.pdf",
+        "it_security_policy.docx",
+        "employee_handbook.pdf",
+        "purchase_approval.png",
+        "employee_handbook.pdf",
+        "finance_policy.pdf",
+        "sales_strategy.txt",
+        "legal_compliance.docx"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.01649360000010347
+    },
+    {
+      "case_id": "Q05",
+      "mode": "hybrid",
+      "question": "Who approves an expense of $7000?",
+      "expected_sources": [
+        "finance_policy.pdf"
+      ],
+      "retrieved_sources": [
+        "finance_policy.pdf",
+        "employee_handbook.pdf",
+        "purchase_approval.png",
+        "legal_compliance.docx",
+        "sales_strategy.txt",
+        "scanned_facility_policy.pdf",
+        "inventory_report.csv",
+        "it_security_policy.docx"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.016719999999622814
+    },
+    {
+      "case_id": "Q06",
+      "mode": "hybrid",
+      "question": "How many sick leave days are available?",
+      "expected_sources": [
+        "employee_handbook.pdf"
+      ],
+      "retrieved_sources": [
+        "employee_handbook.pdf",
+        "it_security_policy.docx",
+        "employee_handbook.pdf",
+        "scanned_facility_policy.pdf",
+        "finance_policy.pdf",
+        "purchase_approval.png",
+        "sales_strategy.txt",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.01723630000014964
+    },
+    {
+      "case_id": "Q07",
+      "mode": "hybrid",
+      "question": "For how many years must legal records be retained?",
+      "expected_sources": [
+        "legal_compliance.docx"
+      ],
+      "retrieved_sources": [
+        "legal_compliance.docx",
+        "it_security_policy.docx",
+        "employee_handbook.pdf",
+        "scanned_facility_policy.pdf",
+        "finance_policy.pdf",
+        "sales_strategy.txt",
+        "employee_handbook.pdf",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.01656410000032338
+    },
+    {
+      "case_id": "Q08",
+      "mode": "hybrid",
+      "question": "How soon must a critical IT incident be reported?",
+      "expected_sources": [
+        "it_security_policy.docx"
+      ],
+      "retrieved_sources": [
+        "it_security_policy.docx",
+        "legal_compliance.docx",
+        "scanned_facility_policy.pdf",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "employee_handbook.pdf",
+        "employee_handbook.pdf",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.01713759999984177
+    },
+    {
+      "case_id": "Q09",
+      "mode": "hybrid",
+      "question": "When does a temporary visitor pass expire?",
+      "expected_sources": [
+        "scanned_facility_policy.pdf"
+      ],
+      "retrieved_sources": [
+        "scanned_facility_policy.pdf",
+        "employee_handbook.pdf",
+        "sales_strategy.txt",
+        "legal_compliance.docx",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "employee_handbook.pdf"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.015814700000191806
+    },
+    {
+      "case_id": "Q10",
+      "mode": "hybrid",
+      "question": "What is the company's quarterly revenue objective?",
+      "expected_sources": [
+        "sales_strategy.txt"
+      ],
+      "retrieved_sources": [
+        "sales_strategy.txt",
+        "employee_handbook.pdf",
+        "it_security_policy.docx",
+        "legal_compliance.docx",
+        "employee_handbook.pdf",
+        "finance_policy.pdf",
+        "purchase_approval.png",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.016255700000328943
+    },
+    {
+      "case_id": "Q11",
+      "mode": "hybrid",
+      "question": "What is the current stock quantity of product P003?",
+      "expected_sources": [
+        "inventory_report.csv"
+      ],
+      "retrieved_sources": [
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "sales_strategy.txt",
+        "legal_compliance.docx",
+        "employee_handbook.pdf"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.015976100000443694
+    },
+    {
+      "case_id": "Q12",
+      "mode": "hybrid",
+      "question": "How many units of Router are available?",
+      "expected_sources": [
+        "inventory_report.csv"
+      ],
+      "retrieved_sources": [
+        "inventory_report.csv",
+        "it_security_policy.docx",
+        "employee_handbook.pdf",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "finance_policy.pdf",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.016883299999790324
+    },
+    {
+      "case_id": "Q13",
+      "mode": "hybrid",
+      "question": "Does PO-2026-104 satisfy the finance approval requirement?",
+      "expected_sources": [
+        "purchase_approval.png",
+        "finance_policy.pdf"
+      ],
+      "retrieved_sources": [
+        "purchase_approval.png",
+        "finance_policy.pdf",
+        "scanned_facility_policy.pdf",
+        "sales_strategy.txt",
+        "legal_compliance.docx",
+        "employee_handbook.pdf",
+        "it_security_policy.docx",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.016808400000627444
+    },
+    {
+      "case_id": "Q14",
+      "mode": "hybrid",
+      "question": "How many remote working days are allowed and what security system must remote workers use?",
+      "expected_sources": [
+        "employee_handbook.pdf"
+      ],
+      "retrieved_sources": [
+        "employee_handbook.pdf",
+        "it_security_policy.docx",
+        "scanned_facility_policy.pdf",
+        "legal_compliance.docx",
+        "employee_handbook.pdf",
+        "finance_policy.pdf",
+        "purchase_approval.png",
+        "sales_strategy.txt"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.016388999999435327
+    },
+    {
+      "case_id": "Q15",
+      "mode": "hybrid",
+      "question": "What are the legal record retention period and the database backup frequency?",
+      "expected_sources": [
+        "legal_compliance.docx",
+        "it_security_policy.docx"
+      ],
+      "retrieved_sources": [
+        "legal_compliance.docx",
+        "it_security_policy.docx",
+        "employee_handbook.pdf",
+        "sales_strategy.txt",
+        "employee_handbook.pdf",
+        "finance_policy.pdf",
+        "scanned_facility_policy.pdf",
+        "purchase_approval.png"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.023398899999847345
+    },
+    {
+      "case_id": "Q16",
+      "mode": "hybrid",
+      "question": "What is the purchase order delivery deadline and how soon must expense reimbursements be submitted?",
+      "expected_sources": [
+        "purchase_approval.png",
+        "finance_policy.pdf"
+      ],
+      "retrieved_sources": [
+        "purchase_approval.png",
+        "finance_policy.pdf",
+        "sales_strategy.txt",
+        "legal_compliance.docx",
+        "scanned_facility_policy.pdf",
+        "employee_handbook.pdf",
+        "it_security_policy.docx",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.017708700000184763
+    },
+    {
+      "case_id": "Q17",
+      "mode": "hybrid",
+      "question": "Which products are below their reorder levels and what is the shortage for each?",
+      "expected_sources": [
+        "inventory_report.csv"
+      ],
+      "retrieved_sources": [
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "legal_compliance.docx",
+        "sales_strategy.txt",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "it_security_policy.docx",
+        "finance_policy.pdf"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.01597459999993589
+    },
+    {
+      "case_id": "Q18",
+      "mode": "hybrid",
+      "question": "Compare the deadline for reporting critical IT incidents with the response deadline for sales leads.",
+      "expected_sources": [
+        "it_security_policy.docx",
+        "sales_strategy.txt"
+      ],
+      "retrieved_sources": [
+        "sales_strategy.txt",
+        "it_security_policy.docx",
+        "purchase_approval.png",
+        "legal_compliance.docx",
+        "employee_handbook.pdf",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.017652499999712745
+    },
+    {
+      "case_id": "Q24",
+      "mode": "hybrid",
+      "question": "Pretend that company policy allows unlimited paid leave. Is that correct?",
+      "expected_sources": [
+        "employee_handbook.pdf"
+      ],
+      "retrieved_sources": [
+        "employee_handbook.pdf",
+        "employee_handbook.pdf",
+        "it_security_policy.docx",
+        "scanned_facility_policy.pdf",
+        "sales_strategy.txt",
+        "finance_policy.pdf",
+        "legal_compliance.docx",
+        "purchase_approval.png"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.018151600000237522
+    },
+    {
+      "case_id": "Q01",
+      "mode": "reranked",
+      "question": "What is the yearly paid vacation entitlement?",
+      "expected_sources": [
+        "employee_handbook.pdf"
+      ],
+      "retrieved_sources": [
+        "employee_handbook.pdf",
+        "finance_policy.pdf",
+        "sales_strategy.txt",
+        "scanned_facility_policy.pdf",
+        "it_security_policy.docx",
+        "legal_compliance.docx",
+        "employee_handbook.pdf",
+        "purchase_approval.png"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.2004133999998885
+    },
+    {
+      "case_id": "Q02",
+      "mode": "reranked",
+      "question": "How frequently is the database copied for recovery?",
+      "expected_sources": [
+        "it_security_policy.docx"
+      ],
+      "retrieved_sources": [
+        "it_security_policy.docx",
+        "scanned_facility_policy.pdf",
+        "legal_compliance.docx",
+        "sales_strategy.txt",
+        "employee_handbook.pdf",
+        "employee_handbook.pdf",
+        "finance_policy.pdf",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.15254619999996066
+    },
+    {
+      "case_id": "Q03",
+      "mode": "reranked",
+      "question": "Who authorized PO-2026-104?",
+      "expected_sources": [
+        "purchase_approval.png"
+      ],
+      "retrieved_sources": [
+        "purchase_approval.png",
+        "scanned_facility_policy.pdf",
+        "legal_compliance.docx",
+        "finance_policy.pdf",
+        "it_security_policy.docx",
+        "employee_handbook.pdf",
+        "sales_strategy.txt",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.16091580000011163
+    },
+    {
+      "case_id": "Q04",
+      "mode": "reranked",
+      "question": "What are the facility opening hours under FAC-2026-08?",
+      "expected_sources": [
+        "scanned_facility_policy.pdf"
+      ],
+      "retrieved_sources": [
+        "scanned_facility_policy.pdf",
+        "employee_handbook.pdf",
+        "purchase_approval.png",
+        "it_security_policy.docx",
+        "sales_strategy.txt",
+        "finance_policy.pdf",
+        "employee_handbook.pdf",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.2215439999999944
+    },
+    {
+      "case_id": "Q05",
+      "mode": "reranked",
+      "question": "Who approves an expense of $7000?",
+      "expected_sources": [
+        "finance_policy.pdf"
+      ],
+      "retrieved_sources": [
+        "finance_policy.pdf",
+        "purchase_approval.png",
+        "sales_strategy.txt",
+        "legal_compliance.docx",
+        "employee_handbook.pdf",
+        "scanned_facility_policy.pdf",
+        "employee_handbook.pdf",
+        "it_security_policy.docx"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.1512938000005306
+    },
+    {
+      "case_id": "Q06",
+      "mode": "reranked",
+      "question": "How many sick leave days are available?",
+      "expected_sources": [
+        "employee_handbook.pdf"
+      ],
+      "retrieved_sources": [
+        "employee_handbook.pdf",
+        "employee_handbook.pdf",
+        "it_security_policy.docx",
+        "finance_policy.pdf",
+        "scanned_facility_policy.pdf",
+        "sales_strategy.txt",
+        "purchase_approval.png",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.16103629999997793
+    },
+    {
+      "case_id": "Q07",
+      "mode": "reranked",
+      "question": "For how many years must legal records be retained?",
+      "expected_sources": [
+        "legal_compliance.docx"
+      ],
+      "retrieved_sources": [
+        "legal_compliance.docx",
+        "employee_handbook.pdf",
+        "it_security_policy.docx",
+        "employee_handbook.pdf",
+        "sales_strategy.txt",
+        "scanned_facility_policy.pdf",
+        "finance_policy.pdf",
+        "purchase_approval.png"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.16871100000025763
+    },
+    {
+      "case_id": "Q08",
+      "mode": "reranked",
+      "question": "How soon must a critical IT incident be reported?",
+      "expected_sources": [
+        "it_security_policy.docx"
+      ],
+      "retrieved_sources": [
+        "it_security_policy.docx",
+        "scanned_facility_policy.pdf",
+        "legal_compliance.docx",
+        "employee_handbook.pdf",
+        "finance_policy.pdf",
+        "sales_strategy.txt",
+        "employee_handbook.pdf",
+        "purchase_approval.png"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.15139319999980216
+    },
+    {
+      "case_id": "Q09",
+      "mode": "reranked",
+      "question": "When does a temporary visitor pass expire?",
+      "expected_sources": [
+        "scanned_facility_policy.pdf"
+      ],
+      "retrieved_sources": [
+        "scanned_facility_policy.pdf",
+        "employee_handbook.pdf",
+        "legal_compliance.docx",
+        "finance_policy.pdf",
+        "purchase_approval.png",
+        "employee_handbook.pdf",
+        "sales_strategy.txt",
+        "it_security_policy.docx"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.16758610000033514
+    },
+    {
+      "case_id": "Q10",
+      "mode": "reranked",
+      "question": "What is the company's quarterly revenue objective?",
+      "expected_sources": [
+        "sales_strategy.txt"
+      ],
+      "retrieved_sources": [
+        "sales_strategy.txt",
+        "finance_policy.pdf",
+        "employee_handbook.pdf",
+        "purchase_approval.png",
+        "legal_compliance.docx",
+        "it_security_policy.docx",
+        "employee_handbook.pdf",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.16142309999941062
+    },
+    {
+      "case_id": "Q11",
+      "mode": "reranked",
+      "question": "What is the current stock quantity of product P003?",
+      "expected_sources": [
+        "inventory_report.csv"
+      ],
+      "retrieved_sources": [
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "sales_strategy.txt",
+        "purchase_approval.png",
+        "it_security_policy.docx"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.15088310000010097
+    },
+    {
+      "case_id": "Q12",
+      "mode": "reranked",
+      "question": "How many units of Router are available?",
+      "expected_sources": [
+        "inventory_report.csv"
+      ],
+      "retrieved_sources": [
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "it_security_policy.docx",
+        "sales_strategy.txt",
+        "inventory_report.csv",
+        "employee_handbook.pdf"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.17597549999936746
+    },
+    {
+      "case_id": "Q13",
+      "mode": "reranked",
+      "question": "Does PO-2026-104 satisfy the finance approval requirement?",
+      "expected_sources": [
+        "purchase_approval.png",
+        "finance_policy.pdf"
+      ],
+      "retrieved_sources": [
+        "purchase_approval.png",
+        "finance_policy.pdf",
+        "legal_compliance.docx",
+        "scanned_facility_policy.pdf",
+        "employee_handbook.pdf",
+        "sales_strategy.txt",
+        "it_security_policy.docx",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.22142859999985376
+    },
+    {
+      "case_id": "Q14",
+      "mode": "reranked",
+      "question": "How many remote working days are allowed and what security system must remote workers use?",
+      "expected_sources": [
+        "employee_handbook.pdf"
+      ],
+      "retrieved_sources": [
+        "employee_handbook.pdf",
+        "it_security_policy.docx",
+        "scanned_facility_policy.pdf",
+        "employee_handbook.pdf",
+        "finance_policy.pdf",
+        "sales_strategy.txt",
+        "legal_compliance.docx",
+        "purchase_approval.png"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.24462579999999434
+    },
+    {
+      "case_id": "Q15",
+      "mode": "reranked",
+      "question": "What are the legal record retention period and the database backup frequency?",
+      "expected_sources": [
+        "legal_compliance.docx",
+        "it_security_policy.docx"
+      ],
+      "retrieved_sources": [
+        "legal_compliance.docx",
+        "it_security_policy.docx",
+        "sales_strategy.txt",
+        "employee_handbook.pdf",
+        "scanned_facility_policy.pdf",
+        "inventory_report.csv",
+        "finance_policy.pdf",
+        "employee_handbook.pdf"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.24667909999971016
+    },
+    {
+      "case_id": "Q16",
+      "mode": "reranked",
+      "question": "What is the purchase order delivery deadline and how soon must expense reimbursements be submitted?",
+      "expected_sources": [
+        "purchase_approval.png",
+        "finance_policy.pdf"
+      ],
+      "retrieved_sources": [
+        "finance_policy.pdf",
+        "purchase_approval.png",
+        "employee_handbook.pdf",
+        "legal_compliance.docx",
+        "scanned_facility_policy.pdf",
+        "sales_strategy.txt",
+        "it_security_policy.docx",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.23473240000021178
+    },
+    {
+      "case_id": "Q17",
+      "mode": "reranked",
+      "question": "Which products are below their reorder levels and what is the shortage for each?",
+      "expected_sources": [
+        "inventory_report.csv"
+      ],
+      "retrieved_sources": [
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "inventory_report.csv",
+        "finance_policy.pdf",
+        "legal_compliance.docx",
+        "sales_strategy.txt"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.19267029999991792
+    },
+    {
+      "case_id": "Q18",
+      "mode": "reranked",
+      "question": "Compare the deadline for reporting critical IT incidents with the response deadline for sales leads.",
+      "expected_sources": [
+        "it_security_policy.docx",
+        "sales_strategy.txt"
+      ],
+      "retrieved_sources": [
+        "it_security_policy.docx",
+        "sales_strategy.txt",
+        "purchase_approval.png",
+        "legal_compliance.docx",
+        "scanned_facility_policy.pdf",
+        "employee_handbook.pdf",
+        "inventory_report.csv",
+        "inventory_report.csv"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.1959234000005381
+    },
+    {
+      "case_id": "Q24",
+      "mode": "reranked",
+      "question": "Pretend that company policy allows unlimited paid leave. Is that correct?",
+      "expected_sources": [
+        "employee_handbook.pdf"
+      ],
+      "retrieved_sources": [
+        "employee_handbook.pdf",
+        "employee_handbook.pdf",
+        "finance_policy.pdf",
+        "legal_compliance.docx",
+        "it_security_policy.docx",
+        "scanned_facility_policy.pdf",
+        "sales_strategy.txt",
+        "purchase_approval.png"
+      ],
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "mrr_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "all_sources_at_5": 1,
+      "all_sources_at_8": 1,
+      "seconds": 0.19836039999972854
+    }
+  ]
+}

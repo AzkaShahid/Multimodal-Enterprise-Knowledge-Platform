@@ -1,0 +1,229 @@
+{
+  "selected_k": 10,
+  "silhouette_score": 0.26852642277874705,
+  "adjusted_rand_index": -0.018233387358184763,
+  "normalized_mutual_information": 0.0,
+  "total_documents": 360,
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "document_count": 36,
+      "top_keywords": [
+        "acknowledge",
+        "affected",
+        "affected stakeholders",
+        "changes",
+        "stakeholders",
+        "stakeholders acknowledge",
+        "provides",
+        "provides updated"
+      ],
+      "department_distribution": {
+        "HR": 6,
+        "Finance": 6,
+        "Sales": 6,
+        "Legal": 6,
+        "IT": 6,
+        "Operations": 6
+      }
+    },
+    {
+      "cluster_id": 1,
+      "document_count": 36,
+      "top_keywords": [
+        "approved",
+        "approved guidelines",
+        "follow approved",
+        "guidelines",
+        "securely",
+        "relevant records",
+        "updated securely",
+        "records updated"
+      ],
+      "department_distribution": {
+        "IT": 6,
+        "Finance": 6,
+        "Legal": 6,
+        "Operations": 6,
+        "Sales": 6,
+        "HR": 6
+      }
+    },
+    {
+      "cluster_id": 2,
+      "document_count": 36,
+      "top_keywords": [
+        "teams verify",
+        "teams",
+        "recommendations address",
+        "responsible teams",
+        "address",
+        "following recommendations",
+        "verify",
+        "report issues"
+      ],
+      "department_distribution": {
+        "HR": 6,
+        "Sales": 6,
+        "Legal": 6,
+        "IT": 6,
+        "Operations": 6,
+        "Finance": 6
+      }
+    },
+    {
+      "cluster_id": 3,
+      "document_count": 36,
+      "top_keywords": [
+        "supporting records",
+        "complete",
+        "complete required",
+        "supporting",
+        "required activities",
+        "outlines requirements",
+        "personnel complete",
+        "maintain supporting"
+      ],
+      "department_distribution": {
+        "Finance": 6,
+        "HR": 6,
+        "Sales": 6,
+        "Legal": 6,
+        "IT": 6,
+        "Operations": 6
+      }
+    },
+    {
+      "cluster_id": 4,
+      "document_count": 36,
+      "top_keywords": [
+        "actions",
+        "current",
+        "corrective actions",
+        "corrective",
+        "current practices",
+        "completed review",
+        "completed",
+        "evaluates current"
+      ],
+      "department_distribution": {
+        "Operations": 6,
+        "HR": 6,
+        "Finance": 6,
+        "Sales": 6,
+        "Legal": 6,
+        "IT": 6
+      }
+    },
+    {
+      "cluster_id": 5,
+      "document_count": 36,
+      "top_keywords": [
+        "annual review",
+        "associated",
+        "evidence implementation",
+        "covers",
+        "covers policies",
+        "review covers",
+        "policies associated",
+        "evidence"
+      ],
+      "department_distribution": {
+        "Operations": 6,
+        "Legal": 6,
+        "Finance": 6,
+        "Sales": 6,
+        "IT": 6,
+        "HR": 6
+      }
+    },
+    {
+      "cluster_id": 6,
+      "document_count": 36,
+      "top_keywords": [
+        "mitigation measures",
+        "mitigation",
+        "measures follow",
+        "risks mitigation",
+        "recent assessment",
+        "activities required",
+        "recent",
+        "measures"
+      ],
+      "department_distribution": {
+        "HR": 6,
+        "Sales": 6,
+        "Finance": 6,
+        "Operations": 6,
+        "IT": 6,
+        "Legal": 6
+      }
+    },
+    {
+      "cluster_id": 7,
+      "document_count": 36,
+      "top_keywords": [
+        "concerning",
+        "approval authorized",
+        "authorized personnel",
+        "authorized",
+        "organization established",
+        "organization",
+        "established procedures",
+        "exceptions"
+      ],
+      "department_distribution": {
+        "IT": 6,
+        "HR": 6,
+        "Finance": 6,
+        "Operations": 6,
+        "Sales": 6,
+        "Legal": 6
+      }
+    },
+    {
+      "cluster_id": 8,
+      "document_count": 36,
+      "top_keywords": [
+        "assessed monthly",
+        "assessed",
+        "committee",
+        "committee reviewed",
+        "implementation progress",
+        "monthly",
+        "monthly meetings",
+        "progress assessed"
+      ],
+      "department_distribution": {
+        "Sales": 6,
+        "IT": 6,
+        "Finance": 6,
+        "Legal": 6,
+        "HR": 6,
+        "Operations": 6
+      }
+    },
+    {
+      "cluster_id": 9,
+      "document_count": 36,
+      "top_keywords": [
+        "findings documented",
+        "improvements needed",
+        "identified",
+        "review identified",
+        "quarterly review",
+        "needed",
+        "reviewed management",
+        "findings"
+      ],
+      "department_distribution": {
+        "Finance": 6,
+        "Operations": 6,
+        "Sales": 6,
+        "HR": 6,
+        "Legal": 6,
+        "IT": 6
+      }
+    }
+  ]
+}

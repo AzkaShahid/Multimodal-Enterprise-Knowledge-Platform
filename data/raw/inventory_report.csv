@@ -1,0 +1,6 @@
+product_id,product_name,stock_quantity,reorder_level,warehouse
+P001,Laptop,45,15,Warehouse A
+P002,Monitor,80,20,Warehouse A
+P003,Keyboard,12,25,Warehouse B
+P004,Office Chair,35,10,Warehouse B
+P005,Router,8,12,Warehouse A

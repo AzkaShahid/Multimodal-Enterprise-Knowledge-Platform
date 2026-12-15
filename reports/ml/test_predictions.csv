@@ -1,0 +1,121 @@
+document_id,text,department,topic_group,predicted_department,correct
+DOC-0566,The management committee has reviewed customer retention programs. Implementation progress will be assessed during monthly meetings.,Sales,Sales-6,Sales,True
+DOC-0056,The management committee has reviewed workplace conduct and disciplinary action. Implementation progress will be assessed during monthly meetings.,HR,HR-5,Operations,False
+DOC-0235,Employees must follow the approved guidelines for user authentication and access management. Relevant records must be updated and securely maintained.,IT,IT-3,Finance,False
+DOC-0136,The management committee has reviewed expense reimbursement. Implementation progress will be assessed during monthly meetings.,Finance,Finance-3,Operations,False
+DOC-0164,This internal report evaluates current practices related to tax reporting and compliance. Corrective actions should be completed before the next review.,Finance,Finance-6,Legal,False
+DOC-0454,This internal report evaluates current practices related to equipment maintenance schedules. Corrective actions should be completed before the next review.,Operations,Operations-5,HR,False
+DOC-0133,The organization has established procedures concerning expense reimbursement. Exceptions require written approval from authorized personnel.,Finance,Finance-3,IT,False
+DOC-0276,The management committee has reviewed cloud infrastructure management. Implementation progress will be assessed during monthly meetings.,IT,IT-7,Finance,False
+DOC-0064,This internal report evaluates current practices related to staff training and professional development. Corrective actions should be completed before the next review.,HR,HR-6,IT,False
+DOC-0491,This document outlines the requirements for resource planning and scheduling. Responsible personnel must complete the required activities and maintain supporting records.,Operations,Operations-9,Legal,False
+DOC-0166,The management committee has reviewed tax reporting and compliance. Implementation progress will be assessed during monthly meetings.,Finance,Finance-6,Legal,False
+DOC-0138,A recent assessment of expense reimbursement highlighted several risks. Mitigation measures and follow-up activities are required.,Finance,Finance-3,IT,False
+DOC-0330,The annual review covers policies associated with intellectual property protection. Evidence of implementation must be available for inspection.,Legal,Legal-2,Finance,False
+DOC-0562,The quarterly review identified improvements needed in customer retention programs. All findings must be documented and reviewed by management.,Sales,Sales-6,Sales,True
+DOC-0239,This operational notice provides updated guidance on user authentication and access management. All affected stakeholders should acknowledge the changes.,IT,IT-3,Operations,False
+DOC-0236,The management committee has reviewed user authentication and access management. Implementation progress will be assessed during monthly meetings.,IT,IT-3,Finance,False
+DOC-0061,This document outlines the requirements for staff training and professional development. Responsible personnel must complete the required activities and maintain supporting records.,HR,HR-6,Legal,False
+DOC-0495,Employees must follow the approved guidelines for resource planning and scheduling. Relevant records must be updated and securely maintained.,Operations,Operations-9,IT,False
+DOC-0524,This internal report evaluates current practices related to marketing campaign performance. Corrective actions should be completed before the next review.,Sales,Sales-2,Operations,False
+DOC-0132,The quarterly review identified improvements needed in expense reimbursement. All findings must be documented and reviewed by management.,Finance,Finance-3,Finance,True
+DOC-0453,The organization has established procedures concerning equipment maintenance schedules. Exceptions require written approval from authorized personnel.,Operations,Operations-5,HR,False
+DOC-0069,This operational notice provides updated guidance on staff training and professional development. All affected stakeholders should acknowledge the changes.,HR,HR-6,Operations,False
+DOC-0498,A recent assessment of resource planning and scheduling highlighted several risks. Mitigation measures and follow-up activities are required.,Operations,Operations-9,IT,False
+DOC-0383,The organization has established procedures concerning legal risk assessment. Exceptions require written approval from authorized personnel.,Legal,Legal-8,Legal,True
+DOC-0321,This document outlines the requirements for intellectual property protection. Responsible personnel must complete the required activities and maintain supporting records.,Legal,Legal-2,Legal,True
+DOC-0275,Employees must follow the approved guidelines for cloud infrastructure management. Relevant records must be updated and securely maintained.,IT,IT-7,Finance,False
+DOC-0529,This operational notice provides updated guidance on marketing campaign performance. All affected stakeholders should acknowledge the changes.,Sales,Sales-2,Operations,False
+DOC-0168,A recent assessment of tax reporting and compliance highlighted several risks. Mitigation measures and follow-up activities are required.,Finance,Finance-6,Legal,False
+DOC-0055,Employees must follow the approved guidelines for workplace conduct and disciplinary action. Relevant records must be updated and securely maintained.,HR,HR-5,IT,False
+DOC-0494,This internal report evaluates current practices related to resource planning and scheduling. Corrective actions should be completed before the next review.,Operations,Operations-9,IT,False
+DOC-0273,The organization has established procedures concerning cloud infrastructure management. Exceptions require written approval from authorized personnel.,IT,IT-7,Finance,False
+DOC-0384,This internal report evaluates current practices related to legal risk assessment. Corrective actions should be completed before the next review.,Legal,Legal-8,Legal,True
+DOC-0381,This document outlines the requirements for legal risk assessment. Responsible personnel must complete the required activities and maintain supporting records.,Legal,Legal-8,Legal,True
+DOC-0070,The annual review covers policies associated with staff training and professional development. Evidence of implementation must be available for inspection.,HR,HR-6,Finance,False
+DOC-0232,The quarterly review identified improvements needed in user authentication and access management. All findings must be documented and reviewed by management.,IT,IT-3,Finance,False
+DOC-0279,This operational notice provides updated guidance on cloud infrastructure management. All affected stakeholders should acknowledge the changes.,IT,IT-7,Operations,False
+DOC-0522,The quarterly review identified improvements needed in marketing campaign performance. All findings must be documented and reviewed by management.,Sales,Sales-2,Operations,False
+DOC-0452,The quarterly review identified improvements needed in equipment maintenance schedules. All findings must be documented and reviewed by management.,Operations,Operations-5,HR,False
+DOC-0057,The following recommendations address workplace conduct and disciplinary action. Responsible teams must verify compliance and report any issues.,HR,HR-5,IT,False
+DOC-0451,This document outlines the requirements for equipment maintenance schedules. Responsible personnel must complete the required activities and maintain supporting records.,Operations,Operations-5,HR,False
+DOC-0323,The organization has established procedures concerning intellectual property protection. Exceptions require written approval from authorized personnel.,Legal,Legal-2,IT,False
+DOC-0278,A recent assessment of cloud infrastructure management highlighted several risks. Mitigation measures and follow-up activities are required.,IT,IT-7,Operations,False
+DOC-0570,The annual review covers policies associated with customer retention programs. Evidence of implementation must be available for inspection.,Sales,Sales-6,Sales,True
+DOC-0382,The quarterly review identified improvements needed in legal risk assessment. All findings must be documented and reviewed by management.,Legal,Legal-8,Legal,True
+DOC-0067,The following recommendations address staff training and professional development. Responsible teams must verify compliance and report any issues.,HR,HR-6,IT,False
+DOC-0058,A recent assessment of workplace conduct and disciplinary action highlighted several risks. Mitigation measures and follow-up activities are required.,HR,HR-5,IT,False
+DOC-0322,The quarterly review identified improvements needed in intellectual property protection. All findings must be documented and reviewed by management.,Legal,Legal-2,Finance,False
+DOC-0528,A recent assessment of marketing campaign performance highlighted several risks. Mitigation measures and follow-up activities are required.,Sales,Sales-2,Operations,False
+DOC-0272,The quarterly review identified improvements needed in cloud infrastructure management. All findings must be documented and reviewed by management.,IT,IT-7,Finance,False
+DOC-0329,This operational notice provides updated guidance on intellectual property protection. All affected stakeholders should acknowledge the changes.,Legal,Legal-2,Operations,False
+DOC-0051,This document outlines the requirements for workplace conduct and disciplinary action. Responsible personnel must complete the required activities and maintain supporting records.,HR,HR-5,Legal,False
+DOC-0238,A recent assessment of user authentication and access management highlighted several risks. Mitigation measures and follow-up activities are required.,IT,IT-3,Operations,False
+DOC-0068,A recent assessment of staff training and professional development highlighted several risks. Mitigation measures and follow-up activities are required.,HR,HR-6,IT,False
+DOC-0169,This operational notice provides updated guidance on tax reporting and compliance. All affected stakeholders should acknowledge the changes.,Finance,Finance-6,Legal,False
+DOC-0163,The organization has established procedures concerning tax reporting and compliance. Exceptions require written approval from authorized personnel.,Finance,Finance-6,Legal,False
+DOC-0140,The annual review covers policies associated with expense reimbursement. Evidence of implementation must be available for inspection.,Finance,Finance-3,Finance,True
+DOC-0060,The annual review covers policies associated with workplace conduct and disciplinary action. Evidence of implementation must be available for inspection.,HR,HR-5,Finance,False
+DOC-0526,The management committee has reviewed marketing campaign performance. Implementation progress will be assessed during monthly meetings.,Sales,Sales-2,Operations,False
+DOC-0326,The management committee has reviewed intellectual property protection. Implementation progress will be assessed during monthly meetings.,Legal,Legal-2,Operations,False
+DOC-0240,The annual review covers policies associated with user authentication and access management. Evidence of implementation must be available for inspection.,IT,IT-3,Finance,False
+DOC-0325,Employees must follow the approved guidelines for intellectual property protection. Relevant records must be updated and securely maintained.,Legal,Legal-2,IT,False
+DOC-0280,The annual review covers policies associated with cloud infrastructure management. Evidence of implementation must be available for inspection.,IT,IT-7,Finance,False
+DOC-0324,This internal report evaluates current practices related to intellectual property protection. Corrective actions should be completed before the next review.,Legal,Legal-2,IT,False
+DOC-0458,A recent assessment of equipment maintenance schedules highlighted several risks. Mitigation measures and follow-up activities are required.,Operations,Operations-5,HR,False
+DOC-0500,The annual review covers policies associated with resource planning and scheduling. Evidence of implementation must be available for inspection.,Operations,Operations-9,Finance,False
+DOC-0530,The annual review covers policies associated with marketing campaign performance. Evidence of implementation must be available for inspection.,Sales,Sales-2,Operations,False
+DOC-0389,This operational notice provides updated guidance on legal risk assessment. All affected stakeholders should acknowledge the changes.,Legal,Legal-8,Legal,True
+DOC-0054,This internal report evaluates current practices related to workplace conduct and disciplinary action. Corrective actions should be completed before the next review.,HR,HR-5,IT,False
+DOC-0567,The following recommendations address customer retention programs. Responsible teams must verify compliance and report any issues.,Sales,Sales-6,Sales,True
+DOC-0387,The following recommendations address legal risk assessment. Responsible teams must verify compliance and report any issues.,Legal,Legal-8,Legal,True
+DOC-0234,This internal report evaluates current practices related to user authentication and access management. Corrective actions should be completed before the next review.,IT,IT-3,Finance,False
+DOC-0165,Employees must follow the approved guidelines for tax reporting and compliance. Relevant records must be updated and securely maintained.,Finance,Finance-6,Legal,False
+DOC-0137,The following recommendations address expense reimbursement. Responsible teams must verify compliance and report any issues.,Finance,Finance-3,IT,False
+DOC-0569,This operational notice provides updated guidance on customer retention programs. All affected stakeholders should acknowledge the changes.,Sales,Sales-6,Sales,True
+DOC-0233,The organization has established procedures concerning user authentication and access management. Exceptions require written approval from authorized personnel.,IT,IT-3,Finance,False
+DOC-0385,Employees must follow the approved guidelines for legal risk assessment. Relevant records must be updated and securely maintained.,Legal,Legal-8,Legal,True
+DOC-0568,A recent assessment of customer retention programs highlighted several risks. Mitigation measures and follow-up activities are required.,Sales,Sales-6,Sales,True
+DOC-0457,The following recommendations address equipment maintenance schedules. Responsible teams must verify compliance and report any issues.,Operations,Operations-5,HR,False
+DOC-0565,Employees must follow the approved guidelines for customer retention programs. Relevant records must be updated and securely maintained.,Sales,Sales-6,Sales,True
+DOC-0134,This internal report evaluates current practices related to expense reimbursement. Corrective actions should be completed before the next review.,Finance,Finance-3,IT,False
+DOC-0496,The management committee has reviewed resource planning and scheduling. Implementation progress will be assessed during monthly meetings.,Operations,Operations-9,Operations,True
+DOC-0170,The annual review covers policies associated with tax reporting and compliance. Evidence of implementation must be available for inspection.,Finance,Finance-6,Legal,False
+DOC-0066,The management committee has reviewed staff training and professional development. Implementation progress will be assessed during monthly meetings.,HR,HR-6,Operations,False
+DOC-0327,The following recommendations address intellectual property protection. Responsible teams must verify compliance and report any issues.,Legal,Legal-2,IT,False
+DOC-0237,The following recommendations address user authentication and access management. Responsible teams must verify compliance and report any issues.,IT,IT-3,Finance,False
+DOC-0497,The following recommendations address resource planning and scheduling. Responsible teams must verify compliance and report any issues.,Operations,Operations-9,IT,False
+DOC-0052,The quarterly review identified improvements needed in workplace conduct and disciplinary action. All findings must be documented and reviewed by management.,HR,HR-5,Finance,False
+DOC-0527,The following recommendations address marketing campaign performance. Responsible teams must verify compliance and report any issues.,Sales,Sales-2,Operations,False
+DOC-0523,The organization has established procedures concerning marketing campaign performance. Exceptions require written approval from authorized personnel.,Sales,Sales-2,Operations,False
+DOC-0564,This internal report evaluates current practices related to customer retention programs. Corrective actions should be completed before the next review.,Sales,Sales-6,Sales,True
+DOC-0062,The quarterly review identified improvements needed in staff training and professional development. All findings must be documented and reviewed by management.,HR,HR-6,Finance,False
+DOC-0328,A recent assessment of intellectual property protection highlighted several risks. Mitigation measures and follow-up activities are required.,Legal,Legal-2,IT,False
+DOC-0135,Employees must follow the approved guidelines for expense reimbursement. Relevant records must be updated and securely maintained.,Finance,Finance-3,IT,False
+DOC-0525,Employees must follow the approved guidelines for marketing campaign performance. Relevant records must be updated and securely maintained.,Sales,Sales-2,Operations,False
+DOC-0231,This document outlines the requirements for user authentication and access management. Responsible personnel must complete the required activities and maintain supporting records.,IT,IT-3,Finance,False
+DOC-0499,This operational notice provides updated guidance on resource planning and scheduling. All affected stakeholders should acknowledge the changes.,Operations,Operations-9,Operations,True
+DOC-0139,This operational notice provides updated guidance on expense reimbursement. All affected stakeholders should acknowledge the changes.,Finance,Finance-3,Operations,False
+DOC-0063,The organization has established procedures concerning staff training and professional development. Exceptions require written approval from authorized personnel.,HR,HR-6,IT,False
+DOC-0521,This document outlines the requirements for marketing campaign performance. Responsible personnel must complete the required activities and maintain supporting records.,Sales,Sales-2,Operations,False
+DOC-0065,Employees must follow the approved guidelines for staff training and professional development. Relevant records must be updated and securely maintained.,HR,HR-6,IT,False
+DOC-0493,The organization has established procedures concerning resource planning and scheduling. Exceptions require written approval from authorized personnel.,Operations,Operations-9,IT,False
+DOC-0053,The organization has established procedures concerning workplace conduct and disciplinary action. Exceptions require written approval from authorized personnel.,HR,HR-5,IT,False
+DOC-0456,The management committee has reviewed equipment maintenance schedules. Implementation progress will be assessed during monthly meetings.,Operations,Operations-5,HR,False
+DOC-0162,The quarterly review identified improvements needed in tax reporting and compliance. All findings must be documented and reviewed by management.,Finance,Finance-6,Legal,False
+DOC-0390,The annual review covers policies associated with legal risk assessment. Evidence of implementation must be available for inspection.,Legal,Legal-8,Legal,True
+DOC-0455,Employees must follow the approved guidelines for equipment maintenance schedules. Relevant records must be updated and securely maintained.,Operations,Operations-5,HR,False
+DOC-0388,A recent assessment of legal risk assessment highlighted several risks. Mitigation measures and follow-up activities are required.,Legal,Legal-8,Legal,True
+DOC-0274,This internal report evaluates current practices related to cloud infrastructure management. Corrective actions should be completed before the next review.,IT,IT-7,Finance,False
+DOC-0167,The following recommendations address tax reporting and compliance. Responsible teams must verify compliance and report any issues.,Finance,Finance-6,Legal,False
+DOC-0563,The organization has established procedures concerning customer retention programs. Exceptions require written approval from authorized personnel.,Sales,Sales-6,Sales,True
+DOC-0059,This operational notice provides updated guidance on workplace conduct and disciplinary action. All affected stakeholders should acknowledge the changes.,HR,HR-5,Operations,False
+DOC-0561,This document outlines the requirements for customer retention programs. Responsible personnel must complete the required activities and maintain supporting records.,Sales,Sales-6,Sales,True
+DOC-0460,The annual review covers policies associated with equipment maintenance schedules. Evidence of implementation must be available for inspection.,Operations,Operations-5,HR,False
+DOC-0161,This document outlines the requirements for tax reporting and compliance. Responsible personnel must complete the required activities and maintain supporting records.,Finance,Finance-6,Legal,False
+DOC-0277,The following recommendations address cloud infrastructure management. Responsible teams must verify compliance and report any issues.,IT,IT-7,Finance,False
+DOC-0386,The management committee has reviewed legal risk assessment. Implementation progress will be assessed during monthly meetings.,Legal,Legal-8,Legal,True
+DOC-0492,The quarterly review identified improvements needed in resource planning and scheduling. All findings must be documented and reviewed by management.,Operations,Operations-9,Finance,False
+DOC-0131,This document outlines the requirements for expense reimbursement. Responsible personnel must complete the required activities and maintain supporting records.,Finance,Finance-3,Legal,False
+DOC-0459,This operational notice provides updated guidance on equipment maintenance schedules. All affected stakeholders should acknowledge the changes.,Operations,Operations-5,HR,False
+DOC-0271,This document outlines the requirements for cloud infrastructure management. Responsible personnel must complete the required activities and maintain supporting records.,IT,IT-7,Finance,False

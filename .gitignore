@@ -1,0 +1,52 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.pyc
+node_modules/
+dist/
+data/processed/
+data/vector_db/
+models/huggingface/
+.env
+data/uploads/
+data/vector_db/
+models/huggingface/
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+credentials.json
+token.json
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Runtime data
+data/uploads/
+data/vector_db/
+
+# Model caches and binaries
+models/huggingface/
+*.joblib
+*.safetensors
+*.gguf
+*.onnx
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/

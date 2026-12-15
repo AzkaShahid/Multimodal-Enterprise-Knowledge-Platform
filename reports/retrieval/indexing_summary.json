@@ -1,0 +1,9 @@
+{
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dimension": 384,
+  "input_chunks": 15,
+  "points_before": 15,
+  "upserted_points": 15,
+  "stale_points_removed": 0,
+  "total_indexed_points": 15
+}
