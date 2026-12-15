@@ -53,7 +53,7 @@ flowchart TD
 
 ### AI Assistant — Cross-Document Reasoning
 
-![AI Assistant](Cross-document-reasonings.png)
+![AI Assistant](cross-document-reasonings.png)
 
 ### Multimodal Document Management
 
