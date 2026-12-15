@@ -49,27 +49,27 @@ flowchart TD
 
 ### Knowledge Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ### AI Assistant — Cross-Document Reasoning
 
-![AI Assistant](screenshots/cross-document-reasoning.png)
+![AI Assistant](cross-document-reasoning.png)
 
 ### Multimodal Document Management
 
-![Documents](screenshots/documents.png)
+![Documents](documents-accessebility.png)
 
 ### Role-Based Document Access
 
-![Access Control](screenshots/access-control.png)
+![Access Control](document-Permission.png)
 
 ### Prompt Injection and Insufficient Evidence Handling
 
-![AI Security](screenshots/prompt-injection.png)
+![AI Security](Prompt-injection.png)
 
 ### Secure Authentication
 
-![Login](screenshots/login.png)
+![Login](login.png)
 
 ## Evaluation Results
 
